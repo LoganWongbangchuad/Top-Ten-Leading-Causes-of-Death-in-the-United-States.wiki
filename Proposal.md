@@ -1,6 +1,8 @@
 Project name
 
-Team info: Name, members, contact
+Team info:
+Team Name - Data Dominators
+Team Members - Logan Wongbangchuad, Seth Boggess, Johnny Woehrle
 
 Project description: Explain the project goal in a paragraph (what problem are you trying to solve, what good you are trying to bring to users, etc.)
 
