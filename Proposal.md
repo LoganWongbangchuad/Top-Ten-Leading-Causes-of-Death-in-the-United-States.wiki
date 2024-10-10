@@ -1,6 +1,3 @@
-Link to dataset
-https://www.kaggle.com/datasets/lainguyn123/student-performance-factors/data
-
 Student Performance Factors
 
 Team info:
@@ -43,4 +40,4 @@ Project details: How do you plan to use the dataset(s) in your project towards t
 
 We plan to use the dataset to ...
 
-References: Related work, studies, links, etc. relating your your project.
+References: Link to Dataset: https://www.kaggle.com/datasets/lainguyn123/student-performance-factors/data
