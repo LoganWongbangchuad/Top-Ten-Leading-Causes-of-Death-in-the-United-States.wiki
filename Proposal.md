@@ -1,4 +1,4 @@
-Project Name: Student Exam Success
+**Project Name**: Student Exam Success
 
 Team information:
 
