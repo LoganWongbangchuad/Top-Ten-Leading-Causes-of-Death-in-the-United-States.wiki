@@ -1,4 +1,4 @@
-Project Name: Student Performance Factors
+Project Name: Student Exam Success
 
 Team information:
 
@@ -9,9 +9,7 @@ Team Members/Email:
 - Seth Boggess(sethpboggess@gmail.com)
 - Johnny Woehrle(jpwoehrle@gmail.com)
 
-Project description: Explain the project goal in a paragraph (what problem are you trying to solve, what good you are trying to bring to users, etc.)
-
-- This project and dataset used will make it possible to predict student success based off many different factors
+Project description: This project and dataset used will make it possible to predict student success based off many different factors
 
 Dataset: Explain your dataset(s), size, features, who provided, purpose, etc.
 
