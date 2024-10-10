@@ -1,21 +1,20 @@
 **Project Name**: Student Exam Success
 
-Team information:
+**Team Name** - Data Dominators
 
-Team Name - Data Dominators
+**Team Members/Email**:
 
-Team Members/Email:
 - Logan Wongbangchuad(ldellwong1@gmail.com)
 - Seth Boggess(sethpboggess@gmail.com)
 - Johnny Woehrle(jpwoehrle@gmail.com)
 
-Project description: This project and dataset used will make it possible to predict student success based off many different factors
+**Project description**: This project and dataset used will make it possible to predict student success based off many different factors
 
-Dataset: Explain your dataset(s), size, features, who provided, purpose, etc.
+**Dataset**: Explain your dataset(s), size, features, who provided, purpose, etc.
 
-Size: 6,607 records
+**Size**: 6,607 records
 
-Features: 20 features. 
+**Features**: 20 features. 
 
 - Hours Studied | Number of hours spent studying per week.
 - Attendance | Percentage of classes attended.
@@ -38,11 +37,11 @@ Features: 20 features.
 - Gender | Gender of the student (Male, Female).
 - Exam_Score | Final exam score.
 
-Who Provided: Practice Data Analysis with me, provided the dataset.
+**Who Provided**: Practice Data Analysis with me, provided the dataset.
 
-Purpose: The purpose of this data set is to predict student success on the final exam based off the factors above. 
+**Purpose**: The purpose of this data set is to predict student success on the final exam based off the factors above. 
 
-Project details: We plan to use the dataset to determine and prepare students for success on upcoming exams and display the data in a coherent format.
+**Project Details**: We plan to use the dataset to determine and prepare students for success on upcoming exams and display the data in a coherent format.
 
-References: 
+**References**: 
 - Link to Dataset: https://www.kaggle.com/datasets/lainguyn123/student-performance-factors/data
