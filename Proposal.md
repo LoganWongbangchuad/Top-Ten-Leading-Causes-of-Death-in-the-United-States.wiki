@@ -39,9 +39,9 @@
 
 **Who Provided**: Practice Data Analysis with me, provided the dataset.
 
-**Purpose**: The purpose of this data set is to predict student success on the final exam based off the factors above. 
+**Purpose**: The purpose of this data set is to analyze the probability of success based off the numerous factors listed above.
 
-**Project Details**: We plan to use the dataset to determine and prepare students for success on upcoming exams and display the data in a coherent format.
+**Project Details**: We plan to use the dataset to analyze and display the data in a coherent format, so that students can see the most/least important factors of studying are.
 
 **References**: 
 - Link to Dataset: https://www.kaggle.com/datasets/lainguyn123/student-performance-factors/data
