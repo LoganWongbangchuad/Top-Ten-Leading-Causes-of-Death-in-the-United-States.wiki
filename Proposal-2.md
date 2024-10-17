@@ -4,9 +4,10 @@ Team Name - Data Dominators
 
 Team Members/Email:
 
-Logan Wongbangchuad([ldellwong1@gmail.com](mailto:ldellwong1@gmail.com))
-Seth Boggess([sethpboggess@gmail.com](mailto:sethpboggess@gmail.com))
-Johnny Woehrle([jpwoehrle@gmail.com](mailto:jpwoehrle@gmail.com))
+* Logan Wongbangchuad([ldellwong1@gmail.com](mailto:ldellwong1@gmail.com))
+* Seth Boggess([sethpboggess@gmail.com](mailto:sethpboggess@gmail.com))
+* Johnny Woehrle([jpwoehrle@gmail.com](mailto:jpwoehrle@gmail.com))
+
 Project description: This project and dataset used will make it possible to predict student success based off many different factors
 
 Dataset: Explain your dataset(s), size, features, who provided, purpose, etc.
