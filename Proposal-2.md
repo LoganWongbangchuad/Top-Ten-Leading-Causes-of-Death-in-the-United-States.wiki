@@ -15,7 +15,12 @@ Size: 10,869 records
 
 Features: 6 features.
 
-
+Year | Year data was collected
+113 Cause Name | Causes of death classified by the International Classification of Diseases
+Cause Name | plain cause name
+State | State the data was collected
+Deaths | Number of deaths
+Age-Adjusted Death Rate |  Age-adjusted death rates (per 100,000 population) are based on the 2000 U.S. standard population.
 Who Provided: Practice Data Analysis with me, provided the dataset.
 
 Purpose: The purpose of this data set is to analyze the probability of success based off the numerous factors listed above.
