@@ -8,7 +8,7 @@ Team Members/Email:
 * Seth Boggess([sethpboggess@gmail.com](mailto:sethpboggess@gmail.com))
 * Johnny Woehrle([jpwoehrle@gmail.com](mailto:jpwoehrle@gmail.com))
 
-Project description: We intend to utilize the dataset to analyze and present the data in a clear and organized manner, making the leading causes of death each year easily understandable.
+Project description: 
 Dataset: Explain your dataset(s), size, features, who provided, purpose, etc.
 
 Size: 10,869 records
@@ -26,7 +26,7 @@ Who Provided: Centers for Disease Control and Prevention provided this dataset. 
 
 Purpose: The purpose of this data set is to analyze the leading causes of death each year throughout each state in the United States from 1999 through 2017.
 
-Project Details: We plan to use the dataset to analyze and display the data in a coherent format, so that leading causes of death each year are easy to see.
+Project Details: We intend to utilize the dataset to analyze and present the data in a clear and organized manner, making the leading causes of death each year readily understandable.
 
 References:
 
