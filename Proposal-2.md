@@ -8,7 +8,7 @@ Team Members/Email:
 * Seth Boggess([sethpboggess@gmail.com](mailto:sethpboggess@gmail.com))
 * Johnny Woehrle([jpwoehrle@gmail.com](mailto:jpwoehrle@gmail.com))
 
-Project description: This project and dataset used will make it possible to predict student success based off many different factors
+Project description: This project and dataset used will show the top 10 leading causes of death per state over a span of 18 years. 
 
 Dataset: Explain your dataset(s), size, features, who provided, purpose, etc.
 
