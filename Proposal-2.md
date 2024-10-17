@@ -20,7 +20,7 @@ Features: 6 features.
 * Cause Name | plain cause name
 * State | State the data was collected
 * Deaths | Number of deaths
-* Age-Adjusted Death Rate |  Age-adjusted death rates (per 100,000 population) are based on the 2000 U.S. standard population.
+* Age-Adjusted Death Rate |  Age-adjusted death rates (per 100,000 population) are based on the 2000 U.S. standard population. Populations used for computing death rates after 2010 are postcensal estimates based on the 2010 census, estimated as of July 1, 2010. Rates for census years are based on populations enumerated in the corresponding censuses. Rates for non-census years before 2010 are revised using updated intercensal population estimates and may differ from rates previously published.
 
 Who Provided: Centers for Disease Control and Prevention provided this dataset. (Data.gov)
 
