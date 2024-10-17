@@ -21,12 +21,13 @@ Cause Name | plain cause name
 State | State the data was collected
 Deaths | Number of deaths
 Age-Adjusted Death Rate |  Age-adjusted death rates (per 100,000 population) are based on the 2000 U.S. standard population.
-Who Provided: Practice Data Analysis with me, provided the dataset.
 
-Purpose: The purpose of this data set is to analyze the probability of success based off the numerous factors listed above.
+Who Provided: Centers for Disease Control and Prevention provided this dataset. (Data.gov)
 
-Project Details: We plan to use the dataset to analyze and display the data in a coherent format, so that students can see the most/least important factors of studying are.
+Purpose: The purpose of this data set is to analyze the leading causes of death each year throughout each state in the United States from 1999 through 2017.
+
+Project Details: We plan to use the dataset to analyze and display the data in a coherent format, so that leading causes of death each year are easy to see.
 
 References:
 
-Link to Dataset: https://www.kaggle.com/datasets/lainguyn123/student-performance-factors/data
+Link to Dataset: https://catalog.data.gov/dataset/nchs-leading-causes-of-death-united-states
