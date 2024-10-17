@@ -8,7 +8,7 @@ Team Members/Email:
 * Seth Boggess([sethpboggess@gmail.com](mailto:sethpboggess@gmail.com))
 * Johnny Woehrle([jpwoehrle@gmail.com](mailto:jpwoehrle@gmail.com))
 
-Project description: We intend to utilize the dataset to analyze and present the data in a clear and organized manner, making the leading causes of death each year readily understandable and potentially make predictions on causes of deaths on years to come.
+Project description: We intend to utilize the dataset to analyze and present the data in a clear and organized manner, making the leading causes of death each year readily understandable and potentially make predictions on causes of deaths for years to come.
 
 Dataset: Explain your dataset(s), size, features, who provided, purpose, etc.
 
